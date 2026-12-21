@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Detailing Guys | Detailing automotriz en Guadalajara y Zapopan</title>
+  <meta name="description" content="PPF, tratamiento cerámico y polarizado en Guadalajara. Además interiores, lavado a detalle y más, según lo que necesite tu auto. Cotiza por WhatsApp. Av. Tepeyac 4296c, Zapopan." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <!-- CAMBIAR: pon aquí tu dominio final cuando lo conectes -->
+  <link rel="canonical" href="https://www.detailingguys.mx/" />
+
+  <!-- Vista previa al compartir (WhatsApp, Facebook, etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Detailing Guys" />
+  <meta property="og:title" content="Detailing Guys | Detailing automotriz en Guadalajara" />
+  <meta property="og:description" content="PPF, cerámico y polarizado para tu auto en Guadalajara. Escríbenos por WhatsApp y cotiza." />
+  <!-- CAMBIAR: la imagen debe llevar la URL completa de tu dominio -->
+  <meta property="og:image" content="https://www.detailingguys.mx/assets/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+
+  <!-- Oculta elementos que se animarán (si algo falla, se muestran a los 3 s) -->
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('js-anim');
+      setTimeout(function () { if (!window.__animReady) document.documentElement.classList.remove('js-anim'); }, 3000);
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="preload" as="image" href="/assets/img/hero-poster.webp" fetchpriority="high" />
+
+  <!-- Datos estructurados para Google (negocio local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoWash",
+    "name": "Detailing Guys",
+    "description": "Detailing automotriz profesional en Guadalajara: PPF, tratamiento cerámico y polarizado, además de interiores, lavado a detalle y más servicios.",
+    "url": "https://www.detailingguys.mx/",
+    "image": "https://www.detailingguys.mx/assets/img/og-image.jpg",
+    "logo": "https://www.detailingguys.mx/assets/img/logo-emblema.png",
+    "telephone": "+52 33 1901 3236",
+    "foundingDate": "2022",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Tepeyac 4296c, Prados Tepeyac",
+      "addressLocality": "Zapopan",
+      "addressRegion": "Jalisco",
+      "postalCode": "45050",
+      "addressCountry": "MX"
+    },
+    "areaServed": ["Guadalajara", "Zapopan"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "14:00" }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/detailingguysgdl",
+      "https://www.tiktok.com/@detailingguysgdl",
+      "https://www.facebook.com/detailingguysgdl"
+    ]
+  }
+  </script>
+
+  <!-- =====================================================
+       MEDICIÓN (desactivada). Para activarla:
+       1) Quita las marcas <!- - y - -> que rodean cada bloque
+       2) Cambia TU_PIXEL_ID y G-XXXXXXXXXX por tus IDs reales
+       ===================================================== -->
+  <!-- Meta Pixel
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'TU_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  -->
+  <!-- Google Analytics 4
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <!--ICON_SPRITE-->
+
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <!-- ================= MENÚ ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#top" class="brand" aria-label="Detailing Guys, inicio">
+        <!-- Pon tu logo en public/assets/img/logo.png -->
+        <img src="/assets/img/logo.png" alt="Detailing Guys" width="187" height="48"
+             onerror="this.hidden=true;this.nextElementSibling.hidden=false" />
+        <span class="brand__text" hidden>DETAILING<b>GUYS</b></span>
+      </a>
+      <nav class="nav__links" id="menu" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Antes / Después</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#resenas">Reseñas</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#" class="btn btn--solid btn--sm" data-wa="nav">
+          <svg class="bi"><use href="#i-whatsapp"/></svg> Cotiza por WhatsApp
+        </a>
+      </nav>
+      <button class="nav__toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= 1. HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero__media" aria-hidden="true">
+        <!-- Pon tu video en public/assets/video/hero.mp4 (menos de 5 MB) -->
+        <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+               poster="/assets/img/hero-poster.webp">
+          <source src="/assets/video/hero.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__shade"></div>
+        <div class="hero__shine"></div>
+      </div>
+      <div class="hero__content container">
+        <p class="eyebrow" data-reveal>Detailing profesional · Guadalajara</p>
+        <h1 class="display" data-split>
+          TU AUTO,<br /><span class="o">OTRO</span> <span>NIVEL<span class="dot">.</span></span>
+        </h1>
+        <p class="lead" data-reveal>
+          Somos expertos en el cuidado de tu auto. Nos especializamos en PPF, tratamiento cerámico y polarizado,
+          y te ofrecemos muchos servicios más según lo que tu auto necesite.
+        </p>
+        <div class="btns" data-reveal>
+          <a href="#" class="btn btn--solid btn--lg" data-wa="hero">
+            <svg class="bi"><use href="#i-whatsapp"/></svg> Cotiza por WhatsApp
+          </a>
+          <a href="#trabajos" class="btn btn--ghost btn--lg">Ver trabajos</a>
+        </div>
+      </div>
+      <a href="#cifras" class="hero__scroll" aria-label="Bajar">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ================= 2. CIFRAS ================= -->
+    <section class="stats" id="cifras" aria-label="Cifras de confianza">
+      <div class="container stats__grid">
+        <div class="stat" data-reveal>
+          <span class="stat__label">Desde el</span>
+          <strong class="stat__num" data-count="2022" data-from="2000">2022</strong>
+          <span class="stat__label">cuidando autos en GDL</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__label">Calificación en Google</span>
+          <!-- Actualiza aquí la calificación y el número de opiniones cuando cambien -->
+          <strong class="stat__num" data-count="4.4" data-from="0">4.4</strong>
+          <span class="stat__label"><span class="stars" aria-hidden="true">★</span> 45 opiniones</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__label">Servicios</span>
+          <strong class="stat__num stat__num--text">A TU MEDIDA</strong>
+          <span class="stat__label">según lo que necesita tu auto</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__label">Abrimos</span>
+          <strong class="stat__num" data-count="6" data-from="0">6</strong>
+          <span class="stat__label">días a la semana</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. SERVICIOS ================= -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Servicios</p>
+          <h2 class="title" data-split>LO QUE TU AUTO <span class="o">NECESITA</span></h2>
+          <p class="section__intro" data-reveal>Cada auto llega distinto. Te decimos qué necesita el tuyo, sin vender de más.</p>
+        </header>
+
+        <div class="cards">
+          <!-- FOTO DE RELLENO (Unsplash): REEMPLAZAR por foto real -->
+          <article class="card" data-reveal>
+            <div class="card__img">
+              <img loading="lazy" decoding="async" width="800" height="600" alt="Frente de auto deportivo protegido"
+                   src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop&fm=webp&q=70"
+                   srcset="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=480&h=360&fit=crop&fm=webp&q=70 480w, https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop&fm=webp&q=70 800w"
+                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" />
+              <span class="card__num">01</span>
+            </div>
+            <div class="card__body">
+              <h3><i data-lucide="shield-check"></i> PPF</h3>
+              <p>Película transparente que protege tu pintura de piedras, rayones y marcas del día a día. Invisible a la vista, se nota con los años.</p>
+              <a href="#" class="btn btn--ghost btn--sm" data-wa="ppf">Pregunta por este servicio</a>
+            </div>
+          </article>
+          <!-- FOTO DE RELLENO (Unsplash): REEMPLAZAR por foto real -->
+          <article class="card" data-reveal>
+            <div class="card__img">
+              <img loading="lazy" decoding="async" width="800" height="600" alt="Auto con acabado de alto brillo"
+                   src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&h=600&fit=crop&fm=webp&q=70"
+                   srcset="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=480&h=360&fit=crop&fm=webp&q=70 480w, https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&h=600&fit=crop&fm=webp&q=70 800w"
+                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" />
+              <span class="card__num">02</span>
+            </div>
+            <div class="card__body">
+              <h3><i data-lucide="gem"></i> Tratamiento cerámico</h3>
+              <p>Una capa que protege la pintura del sol, la lluvia y la suciedad, y le da un brillo profundo. Tu auto se mantiene limpio por más tiempo.</p>
+              <a href="#" class="btn btn--ghost btn--sm" data-wa="ceramico">Pregunta por este servicio</a>
+            </div>
+          </article>
+          <!-- FOTO DE RELLENO (Unsplash): REEMPLAZAR por foto real -->
+          <article class="card" data-reveal>
+            <div class="card__img">
+              <img loading="lazy" decoding="async" width="800" height="600" alt="Auto con ventanas polarizadas"
+                   src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=600&fit=crop&fm=webp&q=70"
+                   srcset="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=480&h=360&fit=crop&fm=webp&q=70 480w, https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=600&fit=crop&fm=webp&q=70 800w"
+                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" />
+              <span class="card__num">03</span>
+            </div>
+            <div class="card__body">
+              <h3><i data-lucide="sun"></i> Polarizado</h3>
+              <p>Menos calor dentro del auto, más privacidad y protección para tus interiores. Te ayudamos a elegir el tono adecuado.</p>
+              <a href="#" class="btn btn--ghost btn--sm" data-wa="polarizado">Pregunta por este servicio</a>
+            </div>
+          </article>
+          <!-- FOTO DE RELLENO (Unsplash): REEMPLAZAR por foto real -->
+          <article class="card" data-reveal>
+            <div class="card__img">
+              <img loading="lazy" decoding="async" width="800" height="600" alt="Interior de auto limpio"
+                   src="https://images.unsplash.com/photo-1610647752706-3bb12232b3ab?w=800&h=600&fit=crop&fm=webp&q=70"
+                   srcset="https://images.unsplash.com/photo-1610647752706-3bb12232b3ab?w=480&h=360&fit=crop&fm=webp&q=70 480w, https://images.unsplash.com/photo-1610647752706-3bb12232b3ab?w=800&h=600&fit=crop&fm=webp&q=70 800w"
+                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" />
+              <span class="card__num">04</span>
+            </div>
+            <div class="card__body">
+              <h3><i data-lucide="armchair"></i> Interiores</h3>
+              <p>Asientos, alfombras, tablero y techo como el primer día. Quitamos manchas y olores que un lavado normal no saca.</p>
+              <a href="#" class="btn btn--ghost btn--sm" data-wa="interiores">Pregunta por este servicio</a>
+            </div>
+          </article>
+          <!-- FOTO DE RELLENO (Unsplash): REEMPLAZAR por foto real -->
+          <article class="card" data-reveal>
+            <div class="card__img">
+              <img loading="lazy" decoding="async" width="800" height="600" alt="Lavado a detalle de un auto con espuma"
+                   src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800&h=600&fit=crop&fm=webp&q=70"
+                   srcset="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=480&h=360&fit=crop&fm=webp&q=70 480w, https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800&h=600&fit=crop&fm=webp&q=70 800w"
+                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" />
+              <span class="card__num">05</span>
+            </div>
+            <div class="card__body">
+              <h3><i data-lucide="droplets"></i> Lavado a detalle</h3>
+              <p>Limpieza profunda por dentro y por fuera, sin rayar la pintura. Ideal si tu auto ya no se ve igual aunque lo laves seguido.</p>
+              <a href="#" class="btn btn--ghost btn--sm" data-wa="lavado">Pregunta por este servicio</a>
+            </div>
+          </article>
+
+          <!-- Tarjeta extra: para quien no sabe qué servicio necesita -->
+          <article class="card card--cta" data-reveal>
+            <div class="card__body">
+              <i data-lucide="message-circle" class="card__bigicon"></i>
+              <h3>Y mucho más</h3>
+              <p>Tenemos más servicios según tu auto. Mándanos fotos por WhatsApp y te recomendamos lo que de verdad le hace falta.</p>
+              <a href="#" class="btn btn--solid btn--sm" data-wa="hero">
+                <svg class="bi"><use href="#i-whatsapp"/></svg> Pregúntanos por tu auto
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. ANTES / DESPUÉS ================= -->
+    <section class="ba" id="trabajos">
+      <div class="ba__pin">
+        <div class="container ba__layout">
+          <header class="section__head ba__head">
+            <p class="eyebrow" data-reveal>Resultados</p>
+            <h2 class="title" data-split>ANTES <span class="o">/</span> DESPUÉS</h2>
+            <p class="section__intro" data-reveal>Arrastra la línea para comparar. Así se ve un trabajo bien hecho.</p>
+            <a href="#" class="btn btn--solid btn--lg ba__cta" data-wa="antes_despues" data-reveal>
+              <svg class="bi"><use href="#i-whatsapp"/></svg> Quiero este resultado
+            </a>
+          </header>
+
+          <!-- FOTOS DE RELLENO (Unsplash): REEMPLAZAR por un antes y un después REALES del mismo auto,
+               tomados desde el mismo ángulo. El "antes" ahora es la misma foto con un filtro. -->
+          <div class="compare" id="compare" style="--pos:50%">
+            <img class="compare__img compare__after" loading="lazy" decoding="async" width="1200" height="800"
+                 alt="Después: auto con pintura corregida y brillante"
+                 src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1200&h=800&fit=crop&fm=webp&q=72" />
+            <img class="compare__img compare__before compare__before--fake" loading="lazy" decoding="async" width="1200" height="800"
+                 alt="Antes: auto con pintura opaca y sucia"
+                 src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1200&h=800&fit=crop&fm=webp&q=72" />
+            <span class="compare__tag compare__tag--l">Antes</span>
+            <span class="compare__tag compare__tag--r">Después</span>
+            <div class="compare__handle" aria-hidden="true"><span><i data-lucide="move-horizontal"></i></span></div>
+            <input class="compare__range" type="range" min="0" max="100" value="50"
+                   aria-label="Deslizar para comparar antes y después" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. PROCESO ================= -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Proceso</p>
+          <h2 class="title" data-split>ASÍ <span class="o">TRABAJAMOS</span></h2>
+        </header>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__n">01</span>
+            <i data-lucide="message-circle"></i>
+            <h3>Nos escribes por WhatsApp</h3>
+            <p>Cuéntanos qué auto tienes y qué te gustaría mejorar. Si puedes, mándanos fotos.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n">02</span>
+            <i data-lucide="scan-search"></i>
+            <h3>Diagnóstico</h3>
+            <p>Revisamos el estado real de tu auto, por fotos o en el taller, y te explicamos qué necesita.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n">03</span>
+            <i data-lucide="clipboard-check"></i>
+            <h3>Cotización a tu medida</h3>
+            <p>Te damos un precio claro según tu auto. Sin paquetes genéricos ni sorpresas.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n">04</span>
+            <i data-lucide="calendar-check"></i>
+            <h3>Agendamos y trabajamos</h3>
+            <p>Eliges el día. Trabajamos tu auto con calma, con productos profesionales y el cuidado que merece.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n">05</span>
+            <i data-lucide="key-round"></i>
+            <h3>Entrega</h3>
+            <p>Te entregamos tu auto, te mostramos el resultado y te decimos cómo cuidarlo para que dure.</p>
+          </li>
+        </ol>
+        <div class="center" data-reveal>
+          <a href="#" class="btn btn--solid btn--lg" data-wa="proceso">
+            <svg class="bi"><use href="#i-whatsapp"/></svg> Agenda tu diagnóstico
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. RESEÑAS ================= -->
+    <section class="section section--alt" id="resenas">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Reseñas de Google</p>
+          <h2 class="title" data-split>LO QUE <span class="o">DICEN</span></h2>
+        </header>
+        <!-- Reseñas reales de Google Maps (5 estrellas). Texto tal cual lo escribió cada cliente. -->
+        <div class="reviews">
+          <figure class="review" data-reveal>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“Excelente trabajo, detallado y PPF de lo mejor. Realmente nada careros como otros lados y bien hechos.”</blockquote>
+            <figcaption>Julio César M. · Reseña de Google</figcaption>
+          </figure>
+          <figure class="review" data-reveal>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“Dejaron mi carro mejor que como nuevo! Increíble trabajo, lo recomiendo al 100%”</blockquote>
+            <figcaption>Kevin M. · Reseña de Google</figcaption>
+          </figure>
+          <figure class="review" data-reveal>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“Son los mejores excelente trabajo solo les di mi idea y ellos la plasmaron súper atención gracias 100% Recomendable”</blockquote>
+            <figcaption>Ricardo R. · Reseña de Google</figcaption>
+          </figure>
+        </div>
+        <p class="reviews__more" data-reveal>
+          <a href="https://www.google.com/maps?cid=2166304402450292387" target="_blank" rel="noopener">Ver todas las reseñas en Google →</a>
+        </p>
+        <div class="center" data-reveal>
+          <a href="#" class="btn btn--solid btn--lg" data-wa="resenas">
+            <svg class="bi"><use href="#i-whatsapp"/></svg> Cotiza por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. PREGUNTAS FRECUENTES ================= -->
+    <!-- REVISAR: confirma que estas respuestas reflejan cómo trabajan ustedes -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Preguntas frecuentes</p>
+          <h2 class="title" data-split>TUS <span class="o">DUDAS</span></h2>
+        </header>
+        <div class="faq">
+          <details data-reveal>
+            <summary>¿Necesito agendar cita? <i data-lucide="plus"></i></summary>
+            <div class="faq__a"><p>Sí. Así te damos el tiempo que tu auto necesita. Escríbenos por WhatsApp y apartamos tu día.</p></div>
+          </details>
+          <details data-reveal>
+            <summary>¿Cuánto tiempo tardan? <i data-lucide="plus"></i></summary>
+            <div class="faq__a"><p>Depende del servicio y del estado del auto. Un lavado a detalle se entrega mucho antes que un cerámico o un PPF. Al cotizar te decimos el tiempo exacto.</p></div>
+          </details>
+          <details data-reveal>
+            <summary>¿Qué diferencia hay entre cerámico y PPF? <i data-lucide="plus"></i></summary>
+            <div class="faq__a"><p>El cerámico da brillo y hace que la suciedad no se pegue. El PPF es una película más gruesa que protege contra piedras y rayones. Muchos clientes combinan ambos; te recomendamos según cómo usas tu auto.</p></div>
+          </details>
+          <details data-reveal>
+            <summary>¿Puedo mandar fotos antes de ir? <i data-lucide="plus"></i></summary>
+            <div class="faq__a"><p>Claro. Con unas fotos por WhatsApp te damos una idea de lo que necesita tu auto antes de que vengas.</p></div>
+          </details>
+          <details data-reveal>
+            <summary>¿Cuánto cuesta? <i data-lucide="plus"></i></summary>
+            <div class="faq__a">
+              <p>Depende del estado de tu auto. Escríbenos y te cotizamos.</p>
+              <a href="#" class="btn btn--solid btn--sm" data-wa="faq">
+                <svg class="bi"><use href="#i-whatsapp"/></svg> Cotiza por WhatsApp
+              </a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. UBICACIÓN ================= -->
+    <section class="section section--alt" id="ubicacion">
+      <div class="container loc">
+        <div class="loc__info">
+          <p class="eyebrow" data-reveal>Ubicación</p>
+          <h2 class="title" data-split>VISÍTANOS EN <span class="o">ZAPOPAN</span></h2>
+          <ul class="loc__list" data-reveal>
+            <li><i data-lucide="map-pin"></i>
+              <span>Av. Tepeyac 4296c, Prados Tepeyac,<br />45050 Zapopan, Jal.</span></li>
+            <li><i data-lucide="clock"></i>
+              <span>Lunes a viernes: 8:00 am – 6:00 pm<br />Sábados: 8:00 am – 2:00 pm</span></li>
+            <li><svg class="bi"><use href="#i-whatsapp"/></svg>
+              <span>33 1901 3236</span></li>
+          </ul>
+
+          <!-- Mini formulario: solo arma el mensaje de WhatsApp, no guarda datos -->
+          <form class="quick" id="quickForm" data-reveal>
+            <p class="quick__title">Cotización rápida</p>
+            <label><span>Tu nombre</span><input name="nombre" type="text" autocomplete="given-name" required /></label>
+            <label><span>Tu auto (marca, modelo, año)</span><input name="auto" type="text" placeholder="Ej. Mazda 3 2021" required /></label>
+            <label><span>Servicio</span>
+              <select name="servicio">
+                <option>No estoy seguro, quiero asesoría</option>
+                <option>PPF (protección de pintura)</option>
+                <option>Tratamiento cerámico</option>
+                <option>Polarizado</option>
+                <option>Interiores</option>
+                <option>Lavado a detalle</option>
+                <option>Otro servicio</option>
+              </select>
+            </label>
+            <button class="btn btn--solid" type="submit">
+              <svg class="bi"><use href="#i-whatsapp"/></svg> Enviar por WhatsApp
+            </button>
+          </form>
+        </div>
+        <div class="loc__map" data-reveal>
+          <iframe title="Mapa de Detailing Guys en Zapopan" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=Av.+Tepeyac+4296c,+Prados+Tepeyac,+45050+Zapopan,+Jal.&output=embed"></iframe>
+          <a class="btn btn--ghost btn--sm loc__dir" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/dir/?api=1&destination=Av.+Tepeyac+4296c,+Prados+Tepeyac,+45050+Zapopan,+Jal.">
+            <i data-lucide="navigation"></i> Cómo llegar
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9. CIERRE ================= -->
+    <section class="closing">
+      <!-- FOTO DE RELLENO (Unsplash): REEMPLAZAR por foto real -->
+      <img class="closing__bg" loading="lazy" decoding="async" alt="" aria-hidden="true" width="1600" height="900"
+           src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1600&h=900&fit=crop&fm=webp&q=65" />
+      <div class="closing__shade"></div>
+      <div class="container closing__content">
+        <h2 class="display display--md" data-split>¿LISTO PARA QUE TU AUTO SE VEA <span class="o">ASÍ</span>?</h2>
+        <p class="lead" data-reveal>Escríbenos, cuéntanos de tu auto y te respondemos con una cotización a tu medida.</p>
+        <a href="#" class="btn btn--solid btn--xl" data-wa="cierre" data-reveal>
+          <svg class="bi"><use href="#i-whatsapp"/></svg> Escríbenos por WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 10. FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="brand" aria-label="Detailing Guys, inicio">
+          <img src="/assets/img/logo.png" alt="Detailing Guys" width="187" height="48" loading="lazy"
+               onerror="this.hidden=true;this.nextElementSibling.hidden=false" />
+          <span class="brand__text" hidden>DETAILING<b>GUYS</b></span>
+        </a>
+        <p class="footer__tag">Detailing profesional en Guadalajara desde 2022.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/detailingguysgdl" target="_blank" rel="noopener" aria-label="Instagram @detailingguysgdl"><svg class="bi"><use href="#i-instagram"/></svg></a>
+          <a href="https://www.tiktok.com/@detailingguysgdl" target="_blank" rel="noopener" aria-label="TikTok @detailingguysgdl"><svg class="bi"><use href="#i-tiktok"/></svg></a>
+          <a href="https://www.facebook.com/detailingguysgdl" target="_blank" rel="noopener" aria-label="Facebook detailingguysgdl"><svg class="bi"><use href="#i-facebook"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__h">Contacto</p>
+        <ul class="footer__list">
+          <li><a href="#" data-wa="footer">WhatsApp: 33 1901 3236</a></li>
+          <li>Av. Tepeyac 4296c, Prados Tepeyac, 45050 Zapopan, Jal.</li>
+          <li>Lun–Vie 8 am – 6 pm · Sáb 8 am – 2 pm</li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__h">Explora</p>
+        <ul class="footer__list">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#trabajos">Antes / Después</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="/aviso-privacidad.html">Aviso de privacidad</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> Detailing Guys. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="wa-float" data-wa="flotante" aria-label="Escríbenos por WhatsApp">
+    <svg class="bi"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <!-- Barra fija en celular -->
+  <a href="#" class="wa-bar" data-wa="barra_movil">
+    <svg class="bi"><use href="#i-whatsapp"/></svg> Escríbenos por WhatsApp
+  </a>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
