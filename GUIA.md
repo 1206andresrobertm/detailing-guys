@@ -51,33 +51,27 @@ git commit -m "Describe el cambio"
 git push
 ```
 
-## 4. Conectar a Netlify (publicación automática)
-1. Entra a app.netlify.com e inicia sesión **con tu cuenta de GitHub**.
-2. **Add new site → Import an existing project → GitHub** → elige `detailing-guys`.
-3. Netlify lee solo la configuración (`netlify.toml`): comando `npm run build`, carpeta `dist`. Clic en **Deploy**.
-4. En 1–2 minutos tendrás una dirección tipo `algo-random.netlify.app`. En **Site configuration → Change site name** puedes ponerle `detailingguys`.
-5. Listo: cada vez que hagas `git push`, Netlify publica la nueva versión sola.
+## 4. Publicación automática (GitHub Pages, gratis)
+El sitio se publica en **GitHub Pages** desde el repositorio `1206andresrobertm/detailing-guys` (público, requisito del plan gratis).
+1. El archivo `.github/workflows/deploy.yml` hace todo: cada vez que haces `git push` a `main`, GitHub corre `npm run build` y publica la carpeta `dist`.
+2. Para ver si una publicación salió bien: en GitHub → pestaña **Actions**. Palomita verde = publicado (tarda 1–2 min).
+3. En **Settings → Pages** debe decir: Source **GitHub Actions**, Custom domain `detailingguys.mx` y **Enforce HTTPS** activado.
+4. El archivo `public/CNAME` (contiene `detailingguys.mx`) le dice a GitHub cuál es tu dominio. **No lo borres.**
 
-## 5. Conectar tu dominio de Squarespace (sin cambiar nameservers)
-**En Netlify:**
-1. **Domain management → Add a domain** → escribe tu dominio (ej. `detailingguys.mx`) → confirma.
-2. Netlify te mostrará los registros a crear. Normalmente son:
-   - **A** · host `@` · valor `75.2.60.5`
-   - **CNAME** · host `www` · valor `TU-SITIO.netlify.app`
-   *(Si Netlify te muestra valores distintos, usa los de Netlify.)*
+## 5. Dominio en Squarespace (sin cambiar nameservers)
+En Squarespace → **Domains** → `detailingguys.mx` → **DNS** → **DNS Settings**, la sección **Registros personalizados** queda así:
+- **A** · `@` · `185.199.108.153`
+- **A** · `@` · `185.199.109.153`
+- **A** · `@` · `185.199.110.153`
+- **A** · `@` · `185.199.111.153`
+- **CNAME** · `www` · `1206andresrobertm.github.io`
+- **TXT** · `fb` · (link de Facebook Ads, ya existía; no se tocó)
 
-**En Squarespace:**
-1. Entra a **Domains** → tu dominio → **DNS** → **DNS Settings**.
-2. Elimina **solo** el bloque **"Opciones predeterminadas de Squarespace"** (4 registros A `198.x.x.x`, el CNAME `www` → `ext-sq.squarespace.com` y el registro **HTTPS**). Ese bloque apunta a Squarespace y choca con Netlify.
-3. **NO borres** el bloque **"Seguridad del correo electrónico"** (TXT de SPF, DMARC y DKIM), ni "Conectar dominio de Squarespace", ni ningún MX/TXT. *(Revisado el 21 dic 2026: tu dominio `detailingguys.mx` no tiene registros MX, o sea, no tiene correo conectado.)*
-4. En **Custom Records → Add record** crea:
-   - Tipo **A**, Host `@`, Data `75.2.60.5`
-   - Tipo **CNAME**, Host `www`, Data `TU-SITIO.netlify.app`
-5. Guarda. Puede tardar de minutos a 48 h en propagarse.
+**NO borres** el bloque **"Seguridad del correo electrónico"** (TXT de SPF, DMARC y DKIM) ni "Conectar dominio de Squarespace". *(Revisado el 21 dic 2026: el dominio no tiene registros MX, o sea, no tiene correo conectado.)*
 
-**De vuelta en Netlify:** en **Domain management → HTTPS** dale **Verify DNS configuration** y luego el certificado SSL se activa solo (candado 🔒).
+Los cambios de DNS tardan de minutos a 48 h en propagarse. Cuando GitHub detecta el dominio, emite el certificado SSL (candado 🔒) solo.
 
-**Último paso:** cuando el dominio funcione, cambia `https://www.detailingguys.mx/` en `index.html` (canonical, og:image y datos estructurados) por tu dominio real.
+**Nota:** el proyecto viejo de Netlify quedó en privado y ya no se usa; puedes borrarlo cuando quieras.
 
 ## 6. Checklist antes de anunciar el sitio
 - [ ] Logo real
@@ -86,6 +80,6 @@ git push
 - [ ] Calificación de Google y 2–3 reseñas reales
 - [ ] Datos PENDIENTES del aviso de privacidad
 - [ ] Meta Pixel y GA4 activados
-- [ ] Dominio real en `index.html`
+- [x] Dominio real en `index.html`
 - [ ] Probar la vista previa: pega tu link en un chat de WhatsApp contigo mismo
 - [ ] Revisar Lighthouse (Chrome → clic derecho → Inspeccionar → Lighthouse)
